@@ -3,10 +3,11 @@ youtu.be
 youtube.com
 youtube.googleapis.com
 youtubei.googleapis.com
+jnn-pa.googleapis.com
+fonts.googleapis.com
 youtubeembeddedplayer.googleapis.com
 ytimg.l.google.com
 ytimg.com
-jnn-pa.googleapis.com
 youtube-nocookie.com
 youtube-ui.l.google.com
 yt-video-upload.l.google.com
@@ -14,3 +15,4 @@ wide-youtube.l.google.com
 youtubekids.com
 ggpht.com
 yt3.googleusercontent.com
+www.gstatic.com
