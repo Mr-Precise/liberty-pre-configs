@@ -101,7 +101,6 @@ steamserver.net
 
 vrchat.com
 vrchat.cloud
-dtuitjyhwcl5y.cloudfront.net
 
 epicgames.dev
 epicgames.com
